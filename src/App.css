@@ -1267,63 +1267,82 @@ body {
   font-size: 13px;
 }
 
-/* ============ RESPONSIVE (keep at the bottom) ============ */
+
+/* ============ RESPONSIVE HERO ============ */
 
 @media (max-width: 800px) {
   .hero-section {
+    min-height: auto;
     flex-direction: column-reverse;
     justify-content: center;
-    align-items: flex-start;
-    text-align: left;
-    padding: 80px 6%;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+    padding: 70px 6% 80px;
+  }
+
+  .hero-content {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    flex: none;
+    justify-content: center;
+  }
+
+  .hero-profile {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  .hero-name {
+    white-space: normal;
+  }
+
+  .hero-role {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .hero-buttons {
-    justify-content: flex-start;
-  }
-
-  .hero-avatar {
-    width: 180px;
-    height: 180px;
-    font-size: 44px;
-  }
-}
-
-@media (max-width: 768px) {
-  .navbar {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .nav-links {
-    gap: 15px;
-    flex-wrap: wrap;
     justify-content: center;
   }
+}
 
-  .about-section,
-  .skills-section {
-    padding: 65px 7%;
+
+/* ============ RESPONSIVE PROJECT CARDS ============ */
+
+@media (max-width: 600px) {
+  .project-card {
+    padding: 25px 20px;
   }
 
-  .about-content {
+  .project-card-body {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 25px;
   }
 
-  .section-heading h2 {
-    font-size: 34px;
+  .project-card-info {
+    padding-left: 0;
+    padding-top: 20px;
+    border-left: none;
+    border-top: 2px solid #a3e635;
+    box-shadow: none;
   }
 
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
-  .skill-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
+  .project-logo.has-image img {
+    max-width: 180px;
+    height: 120px;
   }
 }
+
 
 @media (max-width: 700px) {
   .projects-sticky {
@@ -1366,13 +1385,65 @@ body {
   .modal-logo.has-image img {
     height: 84px;
   }
+}
 
-  .project-card-info {
-    padding-left: 36px;
-    border-left: 2px solid #a3e635;
-    text-align: left;
-    border-top: 2px solid #a3e635;
-    box-shadow: none;
+@media (max-width: 768px) {
+  .navbar {
+  width: 100%;
+  padding: 16px 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-logo {
+  flex-shrink: 0;
+  font-size: 22px;
+}
+
+.nav-links {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px 18px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+  /* ABOUT SECTION */
+  .about-section,
+  .skills-section {
+    padding: 65px 7%;
+  }
+
+  .about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .about-passage,
+  .about-details {
     width: 100%;
+  }
+
+  /* TECHNICAL SKILLS */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .skill-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
   }
 }

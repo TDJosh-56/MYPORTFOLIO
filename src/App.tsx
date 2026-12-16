@@ -54,8 +54,8 @@ function Hero() {
 
       <div className="hero-image">
         <img
-          src="/images/profile.png"
-          alt="Joshua's Profile"
+          src={`${import.meta.env.BASE_URL}images/profile.png`}
+          alt="Profile"
           className="hero-profile"
         />
       </div>
